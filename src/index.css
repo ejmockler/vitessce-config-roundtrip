@@ -1,0 +1,123 @@
+:root {
+  font: 14px/1.45 system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: #1d1d1f;
+  background: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  height: 100vh;
+}
+
+main {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.panel {
+  padding: 16px;
+  border-right: 1px solid #d9d9de;
+  overflow-y: auto;
+}
+
+.panel h1 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.panel h2 {
+  font-size: 0.95rem;
+  margin: 20px 0 6px;
+}
+
+.meta {
+  color: #5c5c66;
+  margin: 4px 0 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+button {
+  font: inherit;
+  padding: 6px 10px;
+  border: 1px solid #8a8a94;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f1f1f4;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #1a5fb4;
+  outline-offset: 2px;
+}
+
+.error {
+  color: #a4161a;
+  background: #fdecec;
+  padding: 8px;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+
+.notice {
+  color: #14532d;
+  background: #e9f7ee;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+input[type='range'] {
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  table-layout: fixed;
+}
+
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  padding: 4px 6px 4px 0;
+  border-bottom: 1px solid #e6e6ea;
+  overflow-wrap: anywhere;
+  font-weight: normal;
+}
+
+thead th {
+  color: #5c5c66;
+}
+
+.scope {
+  color: #5c5c66;
+}
+
+.loading {
+  padding: 24px;
+}
